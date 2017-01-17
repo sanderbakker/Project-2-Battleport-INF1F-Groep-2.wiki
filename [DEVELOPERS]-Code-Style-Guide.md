@@ -1,6 +1,3 @@
-# [DEVELOPERS] Code Style Guide 
-
-
 ###  1. Variable and function names
 This project is written in "snake_case" (https://en.wikipedia.org/wiki/Snake_case). 
 
