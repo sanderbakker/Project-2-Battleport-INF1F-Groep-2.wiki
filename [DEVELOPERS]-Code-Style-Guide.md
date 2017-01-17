@@ -4,7 +4,8 @@ This project is written in "snake_case" (https://en.wikipedia.org/wiki/Snake_cas
 **Examples:**
 
 Class:
-`class long_class_name:`
+`class Long_class_name:`
+_Take note of the first letter, it should be capitalized!_
 
 Function/Method:
 `def long_function_name():`
